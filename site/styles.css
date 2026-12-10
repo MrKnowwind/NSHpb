@@ -333,3 +333,50 @@ legend span { margin-left: 4px; font-size: 13px; color: var(--muted); font-weigh
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #eef3f0;
+  --surface: #ffffff;
+  --raised: #edf3ef;
+  --line: #ced9d3;
+  --text: #1d3128;
+  --muted: #4f645a;
+  --mint: #12644d;
+  --lavender: #6548a0;
+  --danger: #a52932;
+}
+[data-theme="light"] .topbar { background: var(--surface); border-color: var(--line); }
+[data-theme="light"] .brand-detail { border-color: var(--line); }
+[data-theme="light"] .brand-mark { background: #dbede4; }
+[data-theme="light"] .secondary, [data-theme="light"] .close-button { background: var(--raised); border-color: var(--line); }
+[data-theme="light"] .secondary:hover, [data-theme="light"] .close-button:hover { background: #dcece3; border-color: #7ca08d; }
+[data-theme="light"] .primary { color: #fff; }
+[data-theme="light"] .primary:hover { background: #0f533e; border-color: #0f533e; }
+[data-theme="light"] .hero { background: linear-gradient(107deg, #fbfdf9, #d9efe3); border-color: #b8d2c4; }
+[data-theme="light"] .hero-meta { color: var(--mint); }
+[data-theme="light"] .hero p, [data-theme="light"] .stat-label,
+[data-theme="light"] .stat-value small, [data-theme="light"] .legend-job { color: var(--muted); }
+[data-theme="light"] .hero-stats { background: #f8fdfa; border-color: var(--line); }
+[data-theme="light"] .count { background: #e6f2eb; color: var(--mint); border-color: var(--line); }
+[data-theme="light"] .team, [data-theme="light"] .mode-option,
+[data-theme="light"] .field input, [data-theme="light"] .field textarea, [data-theme="light"] .field select {
+  background-color: #f6faf7; border-color: var(--line);
+}
+[data-theme="light"] .team-progress i { background: #d2e0d9; }
+[data-theme="light"] .team-progress .filled { background: var(--team-color); }
+[data-theme="light"] .vacant { color: var(--muted); border-color: #b8c9c0; }
+[data-theme="light"] .player-card { background: color-mix(in srgb, var(--job-color) 13%, var(--surface)); }
+[data-theme="light"] .job-icon { background: color-mix(in srgb, var(--job-color) 20%, var(--surface)); }
+[data-theme="light"] .job-icon, [data-theme="light"] .main-label {
+  color: color-mix(in srgb, var(--job-color) 42%, #172821);
+}
+[data-theme="light"] .alt-label, [data-theme="light"] .drag-handle, [data-theme="light"] .job-option,
+[data-theme="light"] .field input::placeholder, [data-theme="light"] .field textarea::placeholder { color: var(--muted); }
+[data-theme="light"] .job-option { border-color: var(--line); }
+[data-theme="light"] .vacant.drop-target, [data-theme="light"] .return-area.drop-target, [data-theme="light"] .toast { background: #dcefe4; }
+
+@media (max-width: 380px) {
+  .topbar-inner, .top-actions { flex-wrap: wrap; }
+  .topbar-inner { gap: 6px; padding-block: 8px; }
+}

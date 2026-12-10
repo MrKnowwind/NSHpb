@@ -7,7 +7,8 @@
   <meta name="share-api" content="https://nshpb-shares.mrknowwind-nshpb.workers.dev">
   <meta name="theme-color" content="#101316">
   <title>十二人排表 · 逆水寒</title>
-  <link rel="stylesheet" href="./styles.css?v=3">
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./styles.css?v=4">
   <script type="module" src="./app.mjs?v=4"></script>
 </head>
 <body>
@@ -19,6 +20,7 @@
       </div>
       <div class="top-actions">
         <span class="storage" id="storage"><i aria-hidden="true"></i><span>本地保存</span></span>
+        <button type="button" class="button secondary" id="theme-toggle" aria-label="黑夜模式" aria-pressed="true">切换白天</button>
         <button type="button" class="button secondary" id="import-button"><span class="icon transfer import-icon" aria-hidden="true"></span>导入<span class="action-detail">配置</span></button>
         <button type="button" class="button secondary" id="export-button"><span class="icon transfer" aria-hidden="true"></span>导出<span class="action-detail">配置</span></button>
       </div>
