@@ -10,6 +10,8 @@
   <script src="./theme.js"></script>
   <link rel="stylesheet" href="./styles.css?v=4">
   <script type="module" src="./app.mjs?v=4"></script>
+  <link rel='stylesheet' href='./pig.css'>
+  <script type='module' src='./pig.mjs'></script>
 </head>
 <body>
   <header class="topbar">
@@ -137,5 +139,23 @@
   </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <aside class="pig-dock" aria-label="像素小猪">
+    <button class="pig-dress" aria-haspopup="dialog" aria-controls="pig-dialog">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+        <path d="M8 3a4 4 0 0 0 8 0l7 4-3 5-3-1v10H7V11l-3 1-3-5z"/>
+      </svg>换装
+    </button>
+    <button class="pig-tap" aria-label="点一下小猪">
+      <img src="./pig/pig-pixel.png" alt="" draggable="false">
+      <span hidden>痒痒...</span>
+    </button>
+  </aside>
+  <dialog id="pig-dialog" aria-labelledby="pig-title">
+    <div class="dialog-header">
+      <h2 id="pig-title">小猪换装</h2>
+      <button class="close-button" data-close aria-label="关闭">×</button>
+    </div>
+    <div class="pig-choices"></div>
+  </dialog>
 </body>
 </html>
