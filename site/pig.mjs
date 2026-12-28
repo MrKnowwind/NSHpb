@@ -61,8 +61,12 @@ function setupPig() {
     render();
     clearTimeout(reset);
     reset = setTimeout(() => { taps = 0; render(); }, 5000);
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      bounce?.cancel();
+    bounce?.cancel();
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      bounce = sprite.animate([
+        { transform: 'none' }, { transform: 'translateY(-3px)' }, { transform: 'none' }
+      ], { duration: 180, easing: 'ease-out' });
+    } else {
       bounce = sprite.animate([
         { transform: 'none' }, { transform: 'scale(1.18,.78)' },
         { transform: 'translateY(-12px) scale(.88,1.13)' },
